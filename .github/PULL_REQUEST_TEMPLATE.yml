@@ -1,0 +1,43 @@
+## 🧩 Summary
+Explain what this pull request does and why you’re proposing it.
+
+Example:
+> Added a new `claude.md` config optimized for pair programming onboarding in small teams.
+
+---
+
+## 🔧 Changes
+List the key updates included in this PR.
+
+- [ ] New config file(s)
+- [ ] Documentation update
+- [ ] Example or template improvement
+- [ ] Bug fix or cleanup
+- [ ] Other (describe below)
+
+---
+
+## 💡 Context or Motivation
+Why did you make this change?  
+(e.g., team onboarding feedback, better LLM behavior, adaptation for a specific editor)
+
+---
+
+## 🧠 Source or Inspiration (if applicable)
+If this config or rule was inspired by or adapted from another source, please link it or describe where it came from.
+
+> Example: “Originally based on a Reddit thread in r/LocalLLaMA, modified for team onboarding.”
+
+---
+
+## ✅ Checklist
+Before submitting, please confirm:
+- [ ] The config has been tested locally or in a similar setup
+- [ ] The config does not include any personal or proprietary data
+- [ ] Any borrowed material is attributed or modified under the GPL license
+- [ ] The README or directory index was updated if relevant
+
+---
+
+## 🗣️ Optional Notes
+Add any extra details, screenshots, or context that might help reviewers or future users.

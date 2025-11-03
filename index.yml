@@ -1,0 +1,118 @@
+# LLM Config Commons - Configuration Index
+# This file provides a searchable manifest of all available configurations
+
+configs:
+  - name: global_development.md
+    tool: Claude Code
+    category: general
+    path: claude/general/global_development.md
+    purpose: Global development context for collaborative software engineering with planning-first, peer-to-peer communication style
+    license: GPL-3.0
+    tags:
+      - developer
+      - collaboration
+      - planning
+      - peer-review
+      - communication
+
+  - name: team_tpm_security.md
+    tool: Claude Code
+    category: specialized
+    path: claude/specialized/team_tpm_security.md
+    purpose: Team practices, methodologies, and role-based development guidance for Scrum/Kanban hybrid teams with security integration
+    license: GPL-3.0
+    tags:
+      - team
+      - scrum
+      - kanban
+      - agile
+      - security
+      - tpm
+      - devops
+      - qa
+
+  - name: git_workflow_trunk_based.md
+    tool: Claude Code
+    category: specialized
+    path: claude/specialized/git_workflow_trunk_based.md
+    purpose: Comprehensive git workflow guide for trunk-based development with standard development workflow, GitHub issues integration, and best practices
+    license: GPL-3.0
+    tags:
+      - git
+      - workflow
+      - trunk-based
+      - github
+      - ci-cd
+      - version-control
+      - best-practices
+
+  - name: comprehensive_development.rules
+    tool: Cursor
+    category: general
+    path: cursor/.cursorrules/comprehensive_development.rules
+    purpose: Comprehensive AI collaboration guide covering documentation-first approach, task execution, code quality, testing, debugging, security, and version control
+    license: GPL-3.0
+    tags:
+      - cursor
+      - ai-collaboration
+      - documentation
+      - testing
+      - tdd
+      - security
+      - refactoring
+      - code-quality
+      - typescript
+
+  - name: autonomous_agent_style.md
+    tool: Codex
+    category: general
+    path: codex/general/autonomous_agent_style.md
+    purpose: Autonomous agent operating principles emphasizing persistent execution, intelligent debugging, continuous verification, safe terminal operations, and work handoff protocols
+    license: GPL-3.0
+    tags:
+      - codex
+      - autonomous
+      - persistence
+      - debugging
+      - verification
+      - process-safety
+      - handoff
+      - context-management
+
+  - name: default_cline.md
+    tool: Cline
+    category: general
+    path: cline/.clinerules/default_cline.md
+    purpose: Memory bank system for maintaining project context across agent sessions through structured documentation (projectbrief, productContext, systemPatterns, techContext, activeContext, progress)
+    license: GPL-3.0
+    tags:
+      - cline
+      - memory-bank
+      - context-management
+      - documentation
+      - session-continuity
+      - project-knowledge
+
+# Tag Index for Quick Reference
+#
+# Development Process:
+#   - developer, collaboration, planning, workflow, best-practices
+#
+# Team & Methodology:
+#   - team, scrum, kanban, agile, tpm, peer-review
+#
+# Technical Areas:
+#   - git, version-control, trunk-based, ci-cd, github
+#   - testing, tdd, qa, security, devops
+#   - code-quality, refactoring, typescript
+#
+# Autonomous Agents:
+#   - autonomous, persistence, debugging, verification
+#   - process-safety, handoff, context-management
+#   - memory-bank, session-continuity, project-knowledge
+#
+# Tool-Specific:
+#   - cursor, codex, cline, ai-collaboration
+#
+# Communication:
+#   - communication, documentation
